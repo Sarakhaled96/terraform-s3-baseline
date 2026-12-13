@@ -1,0 +1,15 @@
+# Terraform working directory and state. State belongs in a backend, never in git.
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Real variable values can hold account-specific details.
+terraform.tfvars
+*.auto.tfvars
+
+# CLI overrides
+*.tfplan
+override.tf
+override.tf.json
