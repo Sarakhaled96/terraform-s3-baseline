@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and edit the values you want to change.
+project_name = "demo-reports"
+environment  = "dev"
+aws_region   = "eu-west-1"
+force_destroy = false
